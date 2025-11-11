@@ -1,0 +1,188 @@
+anomaly_timestamp,anomaly_equipment,anomaly_score,log_timestamp,log_operator,log_text,similarity_score,time_diff_hours
+2024-06-24 03:00:00,Drilling Pump 1,0.6235591431504466,2024-06-25 00:00:00,Operator_3,Drilling Pump 1 pressure continues to rise. Temperature also elevated. Scheduled maintenance check.,0.5661385170722979,21.0
+2024-06-24 04:00:00,Drilling Pump 1,0.5998455555320048,2024-06-25 00:00:00,Operator_3,Drilling Pump 1 pressure continues to rise. Temperature also elevated. Scheduled maintenance check.,0.5661385170722979,20.0
+2024-06-24 07:00:00,Drilling Pump 1,0.598142109110563,2024-06-25 00:00:00,Operator_3,Drilling Pump 1 pressure continues to rise. Temperature also elevated. Scheduled maintenance check.,0.5661385170722979,17.0
+2024-06-24 09:00:00,Drilling Pump 1,0.6099833186221496,2024-06-25 00:00:00,Operator_3,Drilling Pump 1 pressure continues to rise. Temperature also elevated. Scheduled maintenance check.,0.5661385170722979,15.0
+2024-06-24 10:00:00,Drilling Pump 1,0.6053192539444522,2024-06-25 00:00:00,Operator_3,Drilling Pump 1 pressure continues to rise. Temperature also elevated. Scheduled maintenance check.,0.5661385170722979,14.0
+2024-06-24 11:00:00,Drilling Pump 1,0.6351191774604902,2024-06-25 00:00:00,Operator_3,Drilling Pump 1 pressure continues to rise. Temperature also elevated. Scheduled maintenance check.,0.5661385170722979,13.0
+2024-06-24 12:00:00,Drilling Pump 1,0.635544763435683,2024-06-25 00:00:00,Operator_3,Drilling Pump 1 pressure continues to rise. Temperature also elevated. Scheduled maintenance check.,0.5661385170722979,12.0
+2024-06-24 13:00:00,Drilling Pump 1,0.6306767016877215,2024-06-25 00:00:00,Operator_3,Drilling Pump 1 pressure continues to rise. Temperature also elevated. Scheduled maintenance check.,0.5661385170722979,11.0
+2024-06-24 14:00:00,Drilling Pump 1,0.6001428702917976,2024-06-25 00:00:00,Operator_3,Drilling Pump 1 pressure continues to rise. Temperature also elevated. Scheduled maintenance check.,0.5661385170722979,10.0
+2024-06-24 15:00:00,Drilling Pump 1,0.6060449362797354,2024-06-25 00:00:00,Operator_3,Drilling Pump 1 pressure continues to rise. Temperature also elevated. Scheduled maintenance check.,0.5661385170722979,9.0
+2024-06-24 16:00:00,Drilling Pump 1,0.652003539238247,2024-06-25 00:00:00,Operator_3,Drilling Pump 1 pressure continues to rise. Temperature also elevated. Scheduled maintenance check.,0.5661385170722979,8.0
+2024-06-24 17:00:00,Drilling Pump 1,0.6273897628211075,2024-06-25 00:00:00,Operator_3,Drilling Pump 1 pressure continues to rise. Temperature also elevated. Scheduled maintenance check.,0.5661385170722979,7.0
+2024-06-24 18:00:00,Drilling Pump 1,0.6273897628211075,2024-06-25 00:00:00,Operator_3,Drilling Pump 1 pressure continues to rise. Temperature also elevated. Scheduled maintenance check.,0.5661385170722979,6.0
+2024-06-24 19:00:00,Drilling Pump 1,0.6552929825102667,2024-06-25 00:00:00,Operator_3,Drilling Pump 1 pressure continues to rise. Temperature also elevated. Scheduled maintenance check.,0.5661385170722979,5.0
+2024-06-25 00:00:00,Drilling Pump 1,0.5978860233845702,2024-06-25 00:00:00,Operator_3,Drilling Pump 1 pressure continues to rise. Temperature also elevated. Scheduled maintenance check.,0.5661385170722979,0.0
+2024-06-25 01:00:00,Drilling Pump 1,0.5985026572426003,2024-06-25 00:00:00,Operator_3,Drilling Pump 1 pressure continues to rise. Temperature also elevated. Scheduled maintenance check.,0.5661385170722979,1.0
+2024-06-25 02:00:00,Drilling Pump 1,0.6192361251459759,2024-06-25 00:00:00,Operator_3,Drilling Pump 1 pressure continues to rise. Temperature also elevated. Scheduled maintenance check.,0.5661385170722979,2.0
+2024-06-25 03:00:00,Drilling Pump 1,0.612271003793808,2024-06-25 00:00:00,Operator_3,Drilling Pump 1 pressure continues to rise. Temperature also elevated. Scheduled maintenance check.,0.5661385170722979,3.0
+2024-06-25 04:00:00,Drilling Pump 1,0.6017625287776869,2024-06-25 00:00:00,Operator_3,Drilling Pump 1 pressure continues to rise. Temperature also elevated. Scheduled maintenance check.,0.5661385170722979,4.0
+2024-06-25 05:00:00,Drilling Pump 1,0.6469868323158989,2024-06-25 00:00:00,Operator_3,Drilling Pump 1 pressure continues to rise. Temperature also elevated. Scheduled maintenance check.,0.5661385170722979,5.0
+2024-06-25 11:00:00,Drilling Pump 1,0.6230255990049963,2024-06-25 00:00:00,Operator_3,Drilling Pump 1 pressure continues to rise. Temperature also elevated. Scheduled maintenance check.,0.5661385170722979,11.0
+2024-06-25 12:00:00,Drilling Pump 1,0.687089673004605,2024-06-25 00:00:00,Operator_3,Drilling Pump 1 pressure continues to rise. Temperature also elevated. Scheduled maintenance check.,0.5661385170722979,12.0
+2024-06-25 13:00:00,Drilling Pump 1,0.6104328633455782,2024-06-25 00:00:00,Operator_3,Drilling Pump 1 pressure continues to rise. Temperature also elevated. Scheduled maintenance check.,0.5661385170722979,13.0
+2024-06-25 14:00:00,Drilling Pump 1,0.6415976905628545,2024-06-25 00:00:00,Operator_3,Drilling Pump 1 pressure continues to rise. Temperature also elevated. Scheduled maintenance check.,0.5661385170722979,14.0
+2024-06-25 15:00:00,Drilling Pump 1,0.6184931879840057,2024-06-25 00:00:00,Operator_3,Drilling Pump 1 pressure continues to rise. Temperature also elevated. Scheduled maintenance check.,0.5661385170722979,15.0
+2024-06-25 16:00:00,Drilling Pump 1,0.6034406386901843,2024-06-25 00:00:00,Operator_3,Drilling Pump 1 pressure continues to rise. Temperature also elevated. Scheduled maintenance check.,0.5661385170722979,16.0
+2024-06-25 17:00:00,Drilling Pump 1,0.6502673566072548,2024-06-25 00:00:00,Operator_3,Drilling Pump 1 pressure continues to rise. Temperature also elevated. Scheduled maintenance check.,0.5661385170722979,17.0
+2024-06-25 18:00:00,Drilling Pump 1,0.6034117167135788,2024-06-25 00:00:00,Operator_3,Drilling Pump 1 pressure continues to rise. Temperature also elevated. Scheduled maintenance check.,0.5661385170722979,18.0
+2024-06-25 19:00:00,Drilling Pump 1,0.6511186178815014,2024-06-25 00:00:00,Operator_3,Drilling Pump 1 pressure continues to rise. Temperature also elevated. Scheduled maintenance check.,0.5661385170722979,19.0
+2024-06-25 21:00:00,Drilling Pump 1,0.6192020871428281,2024-06-25 00:00:00,Operator_3,Drilling Pump 1 pressure continues to rise. Temperature also elevated. Scheduled maintenance check.,0.5661385170722979,21.0
+2024-06-25 23:00:00,Drilling Pump 1,0.6106866914696116,2024-06-25 00:00:00,Operator_3,Drilling Pump 1 pressure continues to rise. Temperature also elevated. Scheduled maintenance check.,0.5661385170722979,23.0
+2024-06-26 00:00:00,Drilling Pump 1,0.6093660754749852,2024-06-25 00:00:00,Operator_3,Drilling Pump 1 pressure continues to rise. Temperature also elevated. Scheduled maintenance check.,0.5661385170722979,24.0
+2024-06-24 16:00:00,Drilling Pump 2,0.5743910487803282,2024-06-25 00:00:00,Operator_3,Drilling Pump 1 pressure continues to rise. Temperature also elevated. Scheduled maintenance check.,0.4961389383568338,8.0
+2024-06-19 11:00:00,Drilling Pump 1,0.6060733218065659,2024-06-20 00:00:00,Operator_3,Noticed gradual increase in pressure on Drilling Pump 1. Monitoring situation.,0.492365963917331,13.0
+2024-06-20 05:00:00,Drilling Pump 1,0.604367967791972,2024-06-20 00:00:00,Operator_3,Noticed gradual increase in pressure on Drilling Pump 1. Monitoring situation.,0.492365963917331,5.0
+2024-06-20 09:00:00,Drilling Pump 1,0.619674487650363,2024-06-20 00:00:00,Operator_3,Noticed gradual increase in pressure on Drilling Pump 1. Monitoring situation.,0.492365963917331,9.0
+2024-06-20 11:00:00,Drilling Pump 1,0.6360308282854152,2024-06-20 00:00:00,Operator_3,Noticed gradual increase in pressure on Drilling Pump 1. Monitoring situation.,0.492365963917331,11.0
+2024-06-20 14:00:00,Drilling Pump 1,0.6352830844600252,2024-06-20 00:00:00,Operator_3,Noticed gradual increase in pressure on Drilling Pump 1. Monitoring situation.,0.492365963917331,14.0
+2024-06-20 21:00:00,Drilling Pump 1,0.6559407418032035,2024-06-20 00:00:00,Operator_3,Noticed gradual increase in pressure on Drilling Pump 1. Monitoring situation.,0.492365963917331,21.0
+2024-06-21 00:00:00,Drilling Pump 1,0.6488537678242604,2024-06-20 00:00:00,Operator_3,Noticed gradual increase in pressure on Drilling Pump 1. Monitoring situation.,0.492365963917331,24.0
+2024-08-12 02:00:00,Mud Pump,0.5548300814683804,2024-08-13 00:00:00,Operator_5,ALERT: Sudden pressure spike detected on Mud Pump! Vibration levels abnormally high. Investigating immediately.,0.47809144373375745,22.0
+2024-08-12 06:00:00,Mud Pump,0.6477356516734797,2024-08-13 00:00:00,Operator_5,ALERT: Sudden pressure spike detected on Mud Pump! Vibration levels abnormally high. Investigating immediately.,0.47809144373375745,18.0
+2024-08-12 20:00:00,Mud Pump,0.5593262445413612,2024-08-13 00:00:00,Operator_5,ALERT: Sudden pressure spike detected on Mud Pump! Vibration levels abnormally high. Investigating immediately.,0.47809144373375745,4.0
+2024-08-12 23:00:00,Mud Pump,0.5712502044470084,2024-08-13 00:00:00,Operator_5,ALERT: Sudden pressure spike detected on Mud Pump! Vibration levels abnormally high. Investigating immediately.,0.47809144373375745,1.0
+2024-08-13 00:00:00,Mud Pump,0.5621586980586012,2024-08-13 00:00:00,Operator_5,ALERT: Sudden pressure spike detected on Mud Pump! Vibration levels abnormally high. Investigating immediately.,0.47809144373375745,0.0
+2024-08-13 04:00:00,Mud Pump,0.7485984377679133,2024-08-13 00:00:00,Operator_5,ALERT: Sudden pressure spike detected on Mud Pump! Vibration levels abnormally high. Investigating immediately.,0.47809144373375745,4.0
+2024-08-13 05:00:00,Mud Pump,0.7833707083023546,2024-08-13 00:00:00,Operator_5,ALERT: Sudden pressure spike detected on Mud Pump! Vibration levels abnormally high. Investigating immediately.,0.47809144373375745,5.0
+2024-08-13 06:00:00,Mud Pump,0.7523756460110568,2024-08-13 00:00:00,Operator_5,ALERT: Sudden pressure spike detected on Mud Pump! Vibration levels abnormally high. Investigating immediately.,0.47809144373375745,6.0
+2024-08-13 07:00:00,Mud Pump,0.7369536227264821,2024-08-13 00:00:00,Operator_5,ALERT: Sudden pressure spike detected on Mud Pump! Vibration levels abnormally high. Investigating immediately.,0.47809144373375745,7.0
+2024-08-13 08:00:00,Mud Pump,0.7468372404026362,2024-08-13 00:00:00,Operator_5,ALERT: Sudden pressure spike detected on Mud Pump! Vibration levels abnormally high. Investigating immediately.,0.47809144373375745,8.0
+2024-08-13 09:00:00,Mud Pump,0.7582590183426577,2024-08-13 00:00:00,Operator_5,ALERT: Sudden pressure spike detected on Mud Pump! Vibration levels abnormally high. Investigating immediately.,0.47809144373375745,9.0
+2024-08-13 10:00:00,Mud Pump,0.7582590183426577,2024-08-13 00:00:00,Operator_5,ALERT: Sudden pressure spike detected on Mud Pump! Vibration levels abnormally high. Investigating immediately.,0.47809144373375745,10.0
+2024-08-13 11:00:00,Mud Pump,0.7452621491100863,2024-08-13 00:00:00,Operator_5,ALERT: Sudden pressure spike detected on Mud Pump! Vibration levels abnormally high. Investigating immediately.,0.47809144373375745,11.0
+2024-08-13 12:00:00,Mud Pump,0.7542256000891958,2024-08-13 00:00:00,Operator_5,ALERT: Sudden pressure spike detected on Mud Pump! Vibration levels abnormally high. Investigating immediately.,0.47809144373375745,12.0
+2024-08-13 13:00:00,Mud Pump,0.7721657541376068,2024-08-13 00:00:00,Operator_5,ALERT: Sudden pressure spike detected on Mud Pump! Vibration levels abnormally high. Investigating immediately.,0.47809144373375745,13.0
+2024-08-13 14:00:00,Mud Pump,0.7557580509745023,2024-08-13 00:00:00,Operator_5,ALERT: Sudden pressure spike detected on Mud Pump! Vibration levels abnormally high. Investigating immediately.,0.47809144373375745,14.0
+2024-08-13 15:00:00,Mud Pump,0.7530706926691979,2024-08-13 00:00:00,Operator_5,ALERT: Sudden pressure spike detected on Mud Pump! Vibration levels abnormally high. Investigating immediately.,0.47809144373375745,15.0
+2024-08-13 16:00:00,Mud Pump,0.7514430233578403,2024-08-13 00:00:00,Operator_5,ALERT: Sudden pressure spike detected on Mud Pump! Vibration levels abnormally high. Investigating immediately.,0.47809144373375745,16.0
+2024-08-13 17:00:00,Mud Pump,0.7658910689666744,2024-08-13 00:00:00,Operator_5,ALERT: Sudden pressure spike detected on Mud Pump! Vibration levels abnormally high. Investigating immediately.,0.47809144373375745,17.0
+2024-08-13 18:00:00,Mud Pump,0.7516736819450331,2024-08-13 00:00:00,Operator_5,ALERT: Sudden pressure spike detected on Mud Pump! Vibration levels abnormally high. Investigating immediately.,0.47809144373375745,18.0
+2024-08-13 19:00:00,Mud Pump,0.7452811750269744,2024-08-13 00:00:00,Operator_5,ALERT: Sudden pressure spike detected on Mud Pump! Vibration levels abnormally high. Investigating immediately.,0.47809144373375745,19.0
+2024-08-13 20:00:00,Mud Pump,0.771612438637193,2024-08-13 00:00:00,Operator_5,ALERT: Sudden pressure spike detected on Mud Pump! Vibration levels abnormally high. Investigating immediately.,0.47809144373375745,20.0
+2024-08-13 21:00:00,Mud Pump,0.7609677911530528,2024-08-13 00:00:00,Operator_5,ALERT: Sudden pressure spike detected on Mud Pump! Vibration levels abnormally high. Investigating immediately.,0.47809144373375745,21.0
+2024-08-13 22:00:00,Mud Pump,0.7410122089487078,2024-08-13 00:00:00,Operator_5,ALERT: Sudden pressure spike detected on Mud Pump! Vibration levels abnormally high. Investigating immediately.,0.47809144373375745,22.0
+2024-08-13 23:00:00,Mud Pump,0.7594172326873978,2024-08-13 00:00:00,Operator_5,ALERT: Sudden pressure spike detected on Mud Pump! Vibration levels abnormally high. Investigating immediately.,0.47809144373375745,23.0
+2024-09-10 03:00:00,Rotary Table,0.5651654611568304,2024-09-11 00:00:00,Operator_2,Rotary Table temperature dropped unexpectedly. Checking cooling system.,0.4743416490252569,21.0
+2024-09-11 08:00:00,Rotary Table,0.6756961931938745,2024-09-11 00:00:00,Operator_2,Rotary Table temperature dropped unexpectedly. Checking cooling system.,0.4743416490252569,8.0
+2024-09-11 09:00:00,Rotary Table,0.6555076888125155,2024-09-11 00:00:00,Operator_2,Rotary Table temperature dropped unexpectedly. Checking cooling system.,0.4743416490252569,9.0
+2024-09-11 10:00:00,Rotary Table,0.6204597435763839,2024-09-11 00:00:00,Operator_2,Rotary Table temperature dropped unexpectedly. Checking cooling system.,0.4743416490252569,10.0
+2024-09-11 11:00:00,Rotary Table,0.6275061002668165,2024-09-11 00:00:00,Operator_2,Rotary Table temperature dropped unexpectedly. Checking cooling system.,0.4743416490252569,11.0
+2024-09-11 12:00:00,Rotary Table,0.6263960376986081,2024-09-11 00:00:00,Operator_2,Rotary Table temperature dropped unexpectedly. Checking cooling system.,0.4743416490252569,12.0
+2024-09-11 13:00:00,Rotary Table,0.6984707074017482,2024-09-11 00:00:00,Operator_2,Rotary Table temperature dropped unexpectedly. Checking cooling system.,0.4743416490252569,13.0
+2024-09-11 14:00:00,Rotary Table,0.636596853830552,2024-09-11 00:00:00,Operator_2,Rotary Table temperature dropped unexpectedly. Checking cooling system.,0.4743416490252569,14.0
+2024-09-11 15:00:00,Rotary Table,0.636596853830552,2024-09-11 00:00:00,Operator_2,Rotary Table temperature dropped unexpectedly. Checking cooling system.,0.4743416490252569,15.0
+2024-09-11 16:00:00,Rotary Table,0.6810432472058715,2024-09-11 00:00:00,Operator_2,Rotary Table temperature dropped unexpectedly. Checking cooling system.,0.4743416490252569,16.0
+2024-09-11 17:00:00,Rotary Table,0.663424044223822,2024-09-11 00:00:00,Operator_2,Rotary Table temperature dropped unexpectedly. Checking cooling system.,0.4743416490252569,17.0
+2024-09-11 18:00:00,Rotary Table,0.6689761961974212,2024-09-11 00:00:00,Operator_2,Rotary Table temperature dropped unexpectedly. Checking cooling system.,0.4743416490252569,18.0
+2024-09-11 19:00:00,Rotary Table,0.6743891686555346,2024-09-11 00:00:00,Operator_2,Rotary Table temperature dropped unexpectedly. Checking cooling system.,0.4743416490252569,19.0
+2024-09-11 20:00:00,Rotary Table,0.6871223184932593,2024-09-11 00:00:00,Operator_2,Rotary Table temperature dropped unexpectedly. Checking cooling system.,0.4743416490252569,20.0
+2024-09-11 21:00:00,Rotary Table,0.6462098402656244,2024-09-11 00:00:00,Operator_2,Rotary Table temperature dropped unexpectedly. Checking cooling system.,0.4743416490252569,21.0
+2024-09-11 22:00:00,Rotary Table,0.6625380723957642,2024-09-11 00:00:00,Operator_2,Rotary Table temperature dropped unexpectedly. Checking cooling system.,0.4743416490252569,22.0
+2024-09-11 23:00:00,Rotary Table,0.6648479739388364,2024-09-11 00:00:00,Operator_2,Rotary Table temperature dropped unexpectedly. Checking cooling system.,0.4743416490252569,23.0
+2024-09-12 00:00:00,Rotary Table,0.652200225456638,2024-09-11 00:00:00,Operator_2,Rotary Table temperature dropped unexpectedly. Checking cooling system.,0.4743416490252569,24.0
+2024-09-11 08:00:00,Rotary Table,0.6756961931938745,2024-09-12 00:00:00,Operator_2,Found issue with Rotary Table temperature sensor. Replacement ordered.,0.447213595499958,16.0
+2024-09-11 09:00:00,Rotary Table,0.6555076888125155,2024-09-12 00:00:00,Operator_2,Found issue with Rotary Table temperature sensor. Replacement ordered.,0.447213595499958,15.0
+2024-09-11 10:00:00,Rotary Table,0.6204597435763839,2024-09-12 00:00:00,Operator_2,Found issue with Rotary Table temperature sensor. Replacement ordered.,0.447213595499958,14.0
+2024-09-11 11:00:00,Rotary Table,0.6275061002668165,2024-09-12 00:00:00,Operator_2,Found issue with Rotary Table temperature sensor. Replacement ordered.,0.447213595499958,13.0
+2024-09-11 12:00:00,Rotary Table,0.6263960376986081,2024-09-12 00:00:00,Operator_2,Found issue with Rotary Table temperature sensor. Replacement ordered.,0.447213595499958,12.0
+2024-09-11 13:00:00,Rotary Table,0.6984707074017482,2024-09-12 00:00:00,Operator_2,Found issue with Rotary Table temperature sensor. Replacement ordered.,0.447213595499958,11.0
+2024-09-11 14:00:00,Rotary Table,0.636596853830552,2024-09-12 00:00:00,Operator_2,Found issue with Rotary Table temperature sensor. Replacement ordered.,0.447213595499958,10.0
+2024-09-11 15:00:00,Rotary Table,0.636596853830552,2024-09-12 00:00:00,Operator_2,Found issue with Rotary Table temperature sensor. Replacement ordered.,0.447213595499958,9.0
+2024-09-11 16:00:00,Rotary Table,0.6810432472058715,2024-09-12 00:00:00,Operator_2,Found issue with Rotary Table temperature sensor. Replacement ordered.,0.447213595499958,8.0
+2024-09-11 17:00:00,Rotary Table,0.663424044223822,2024-09-12 00:00:00,Operator_2,Found issue with Rotary Table temperature sensor. Replacement ordered.,0.447213595499958,7.0
+2024-09-11 18:00:00,Rotary Table,0.6689761961974212,2024-09-12 00:00:00,Operator_2,Found issue with Rotary Table temperature sensor. Replacement ordered.,0.447213595499958,6.0
+2024-09-11 19:00:00,Rotary Table,0.6743891686555346,2024-09-12 00:00:00,Operator_2,Found issue with Rotary Table temperature sensor. Replacement ordered.,0.447213595499958,5.0
+2024-09-11 20:00:00,Rotary Table,0.6871223184932593,2024-09-12 00:00:00,Operator_2,Found issue with Rotary Table temperature sensor. Replacement ordered.,0.447213595499958,4.0
+2024-09-11 21:00:00,Rotary Table,0.6462098402656244,2024-09-12 00:00:00,Operator_2,Found issue with Rotary Table temperature sensor. Replacement ordered.,0.447213595499958,3.0
+2024-09-11 22:00:00,Rotary Table,0.6625380723957642,2024-09-12 00:00:00,Operator_2,Found issue with Rotary Table temperature sensor. Replacement ordered.,0.447213595499958,2.0
+2024-09-11 23:00:00,Rotary Table,0.6648479739388364,2024-09-12 00:00:00,Operator_2,Found issue with Rotary Table temperature sensor. Replacement ordered.,0.447213595499958,1.0
+2024-09-12 00:00:00,Rotary Table,0.652200225456638,2024-09-12 00:00:00,Operator_2,Found issue with Rotary Table temperature sensor. Replacement ordered.,0.447213595499958,0.0
+2024-09-12 01:00:00,Rotary Table,0.6726004500093823,2024-09-12 00:00:00,Operator_2,Found issue with Rotary Table temperature sensor. Replacement ordered.,0.447213595499958,1.0
+2024-09-12 02:00:00,Rotary Table,0.6567065726829133,2024-09-12 00:00:00,Operator_2,Found issue with Rotary Table temperature sensor. Replacement ordered.,0.447213595499958,2.0
+2024-09-12 03:00:00,Rotary Table,0.6667777248533187,2024-09-12 00:00:00,Operator_2,Found issue with Rotary Table temperature sensor. Replacement ordered.,0.447213595499958,3.0
+2024-09-12 04:00:00,Rotary Table,0.6440184581120105,2024-09-12 00:00:00,Operator_2,Found issue with Rotary Table temperature sensor. Replacement ordered.,0.447213595499958,4.0
+2024-09-12 05:00:00,Rotary Table,0.6762112410174888,2024-09-12 00:00:00,Operator_2,Found issue with Rotary Table temperature sensor. Replacement ordered.,0.447213595499958,5.0
+2024-09-12 06:00:00,Rotary Table,0.6756593909621691,2024-09-12 00:00:00,Operator_2,Found issue with Rotary Table temperature sensor. Replacement ordered.,0.447213595499958,6.0
+2024-09-12 07:00:00,Rotary Table,0.6845582032180886,2024-09-12 00:00:00,Operator_2,Found issue with Rotary Table temperature sensor. Replacement ordered.,0.447213595499958,7.0
+2024-09-12 08:00:00,Rotary Table,0.671950912276803,2024-09-12 00:00:00,Operator_2,Found issue with Rotary Table temperature sensor. Replacement ordered.,0.447213595499958,8.0
+2024-09-12 09:00:00,Rotary Table,0.6249798447273238,2024-09-12 00:00:00,Operator_2,Found issue with Rotary Table temperature sensor. Replacement ordered.,0.447213595499958,9.0
+2024-09-12 10:00:00,Rotary Table,0.6426116169816076,2024-09-12 00:00:00,Operator_2,Found issue with Rotary Table temperature sensor. Replacement ordered.,0.447213595499958,10.0
+2024-09-12 11:00:00,Rotary Table,0.6572317048865198,2024-09-12 00:00:00,Operator_2,Found issue with Rotary Table temperature sensor. Replacement ordered.,0.447213595499958,11.0
+2024-09-12 12:00:00,Rotary Table,0.6520668761833351,2024-09-12 00:00:00,Operator_2,Found issue with Rotary Table temperature sensor. Replacement ordered.,0.447213595499958,12.0
+2024-09-12 13:00:00,Rotary Table,0.7288359782964888,2024-09-12 00:00:00,Operator_2,Found issue with Rotary Table temperature sensor. Replacement ordered.,0.447213595499958,13.0
+2024-09-12 14:00:00,Rotary Table,0.6517799291501136,2024-09-12 00:00:00,Operator_2,Found issue with Rotary Table temperature sensor. Replacement ordered.,0.447213595499958,14.0
+2024-09-12 15:00:00,Rotary Table,0.6830742693830301,2024-09-12 00:00:00,Operator_2,Found issue with Rotary Table temperature sensor. Replacement ordered.,0.447213595499958,15.0
+2024-09-12 16:00:00,Rotary Table,0.6976968969358069,2024-09-12 00:00:00,Operator_2,Found issue with Rotary Table temperature sensor. Replacement ordered.,0.447213595499958,16.0
+2024-09-12 17:00:00,Rotary Table,0.694224050595148,2024-09-12 00:00:00,Operator_2,Found issue with Rotary Table temperature sensor. Replacement ordered.,0.447213595499958,17.0
+2024-09-12 18:00:00,Rotary Table,0.6616852915229569,2024-09-12 00:00:00,Operator_2,Found issue with Rotary Table temperature sensor. Replacement ordered.,0.447213595499958,18.0
+2024-09-12 19:00:00,Rotary Table,0.6969397172360743,2024-09-12 00:00:00,Operator_2,Found issue with Rotary Table temperature sensor. Replacement ordered.,0.447213595499958,19.0
+2024-09-12 20:00:00,Rotary Table,0.6908709666312637,2024-09-12 00:00:00,Operator_2,Found issue with Rotary Table temperature sensor. Replacement ordered.,0.447213595499958,20.0
+2024-09-12 21:00:00,Rotary Table,0.666577513985614,2024-09-12 00:00:00,Operator_2,Found issue with Rotary Table temperature sensor. Replacement ordered.,0.447213595499958,21.0
+2024-09-12 22:00:00,Rotary Table,0.6980195993153707,2024-09-12 00:00:00,Operator_2,Found issue with Rotary Table temperature sensor. Replacement ordered.,0.447213595499958,22.0
+2024-09-12 23:00:00,Rotary Table,0.6710662465995586,2024-09-12 00:00:00,Operator_2,Found issue with Rotary Table temperature sensor. Replacement ordered.,0.447213595499958,23.0
+2024-09-13 00:00:00,Rotary Table,0.6684626900106873,2024-09-12 00:00:00,Operator_2,Found issue with Rotary Table temperature sensor. Replacement ordered.,0.447213595499958,24.0
+2024-06-19 04:00:00,Drilling Pump 2,0.5938927769639996,2024-06-20 00:00:00,Operator_3,Noticed gradual increase in pressure on Drilling Pump 1. Monitoring situation.,0.40451991747794525,20.0
+2024-06-19 14:00:00,Drilling Pump 2,0.5802411019577498,2024-06-20 00:00:00,Operator_3,Noticed gradual increase in pressure on Drilling Pump 1. Monitoring situation.,0.40451991747794525,10.0
+2024-06-20 05:00:00,Drilling Pump 2,0.5878639172998739,2024-06-20 00:00:00,Operator_3,Noticed gradual increase in pressure on Drilling Pump 1. Monitoring situation.,0.40451991747794525,5.0
+2024-06-20 17:00:00,Drilling Pump 2,0.5728947840430858,2024-06-20 00:00:00,Operator_3,Noticed gradual increase in pressure on Drilling Pump 1. Monitoring situation.,0.40451991747794525,17.0
+2024-06-20 19:00:00,Drilling Pump 2,0.6023127578897011,2024-06-20 00:00:00,Operator_3,Noticed gradual increase in pressure on Drilling Pump 1. Monitoring situation.,0.40451991747794525,19.0
+2024-06-24 09:00:00,Mud Pump,0.5585321748083958,2024-06-25 00:00:00,Operator_3,Drilling Pump 1 pressure continues to rise. Temperature also elevated. Scheduled maintenance check.,0.3721042037676254,15.0
+2024-08-12 15:00:00,Drilling Pump 2,0.5690641583772258,2024-08-13 00:00:00,Operator_5,ALERT: Sudden pressure spike detected on Mud Pump! Vibration levels abnormally high. Investigating immediately.,0.3585685828003181,9.0
+2024-08-12 02:00:00,Mud Pump,0.5548300814683804,2024-08-13 02:00:00,Operator_5,Mud Pump issue resolved. Pressure relief valve was stuck. Cleaned and tested. System stable.,0.3585685828003181,24.0
+2024-08-12 06:00:00,Mud Pump,0.6477356516734797,2024-08-13 02:00:00,Operator_5,Mud Pump issue resolved. Pressure relief valve was stuck. Cleaned and tested. System stable.,0.3585685828003181,20.0
+2024-08-12 20:00:00,Mud Pump,0.5593262445413612,2024-08-13 02:00:00,Operator_5,Mud Pump issue resolved. Pressure relief valve was stuck. Cleaned and tested. System stable.,0.3585685828003181,6.0
+2024-08-12 23:00:00,Mud Pump,0.5712502044470084,2024-08-13 02:00:00,Operator_5,Mud Pump issue resolved. Pressure relief valve was stuck. Cleaned and tested. System stable.,0.3585685828003181,3.0
+2024-08-13 00:00:00,Mud Pump,0.5621586980586012,2024-08-13 02:00:00,Operator_5,Mud Pump issue resolved. Pressure relief valve was stuck. Cleaned and tested. System stable.,0.3585685828003181,2.0
+2024-08-13 04:00:00,Mud Pump,0.7485984377679133,2024-08-13 02:00:00,Operator_5,Mud Pump issue resolved. Pressure relief valve was stuck. Cleaned and tested. System stable.,0.3585685828003181,2.0
+2024-08-13 05:00:00,Mud Pump,0.7833707083023546,2024-08-13 02:00:00,Operator_5,Mud Pump issue resolved. Pressure relief valve was stuck. Cleaned and tested. System stable.,0.3585685828003181,3.0
+2024-08-13 06:00:00,Mud Pump,0.7523756460110568,2024-08-13 02:00:00,Operator_5,Mud Pump issue resolved. Pressure relief valve was stuck. Cleaned and tested. System stable.,0.3585685828003181,4.0
+2024-08-13 07:00:00,Mud Pump,0.7369536227264821,2024-08-13 02:00:00,Operator_5,Mud Pump issue resolved. Pressure relief valve was stuck. Cleaned and tested. System stable.,0.3585685828003181,5.0
+2024-08-13 08:00:00,Mud Pump,0.7468372404026362,2024-08-13 02:00:00,Operator_5,Mud Pump issue resolved. Pressure relief valve was stuck. Cleaned and tested. System stable.,0.3585685828003181,6.0
+2024-08-13 09:00:00,Mud Pump,0.7582590183426577,2024-08-13 02:00:00,Operator_5,Mud Pump issue resolved. Pressure relief valve was stuck. Cleaned and tested. System stable.,0.3585685828003181,7.0
+2024-08-13 10:00:00,Mud Pump,0.7582590183426577,2024-08-13 02:00:00,Operator_5,Mud Pump issue resolved. Pressure relief valve was stuck. Cleaned and tested. System stable.,0.3585685828003181,8.0
+2024-08-13 11:00:00,Mud Pump,0.7452621491100863,2024-08-13 02:00:00,Operator_5,Mud Pump issue resolved. Pressure relief valve was stuck. Cleaned and tested. System stable.,0.3585685828003181,9.0
+2024-08-13 12:00:00,Mud Pump,0.7542256000891958,2024-08-13 02:00:00,Operator_5,Mud Pump issue resolved. Pressure relief valve was stuck. Cleaned and tested. System stable.,0.3585685828003181,10.0
+2024-08-13 13:00:00,Mud Pump,0.7721657541376068,2024-08-13 02:00:00,Operator_5,Mud Pump issue resolved. Pressure relief valve was stuck. Cleaned and tested. System stable.,0.3585685828003181,11.0
+2024-08-13 14:00:00,Mud Pump,0.7557580509745023,2024-08-13 02:00:00,Operator_5,Mud Pump issue resolved. Pressure relief valve was stuck. Cleaned and tested. System stable.,0.3585685828003181,12.0
+2024-08-13 15:00:00,Mud Pump,0.7530706926691979,2024-08-13 02:00:00,Operator_5,Mud Pump issue resolved. Pressure relief valve was stuck. Cleaned and tested. System stable.,0.3585685828003181,13.0
+2024-08-13 16:00:00,Mud Pump,0.7514430233578403,2024-08-13 02:00:00,Operator_5,Mud Pump issue resolved. Pressure relief valve was stuck. Cleaned and tested. System stable.,0.3585685828003181,14.0
+2024-08-13 17:00:00,Mud Pump,0.7658910689666744,2024-08-13 02:00:00,Operator_5,Mud Pump issue resolved. Pressure relief valve was stuck. Cleaned and tested. System stable.,0.3585685828003181,15.0
+2024-08-13 18:00:00,Mud Pump,0.7516736819450331,2024-08-13 02:00:00,Operator_5,Mud Pump issue resolved. Pressure relief valve was stuck. Cleaned and tested. System stable.,0.3585685828003181,16.0
+2024-08-13 19:00:00,Mud Pump,0.7452811750269744,2024-08-13 02:00:00,Operator_5,Mud Pump issue resolved. Pressure relief valve was stuck. Cleaned and tested. System stable.,0.3585685828003181,17.0
+2024-08-13 20:00:00,Mud Pump,0.771612438637193,2024-08-13 02:00:00,Operator_5,Mud Pump issue resolved. Pressure relief valve was stuck. Cleaned and tested. System stable.,0.3585685828003181,18.0
+2024-08-13 21:00:00,Mud Pump,0.7609677911530528,2024-08-13 02:00:00,Operator_5,Mud Pump issue resolved. Pressure relief valve was stuck. Cleaned and tested. System stable.,0.3585685828003181,19.0
+2024-08-13 22:00:00,Mud Pump,0.7410122089487078,2024-08-13 02:00:00,Operator_5,Mud Pump issue resolved. Pressure relief valve was stuck. Cleaned and tested. System stable.,0.3585685828003181,20.0
+2024-08-13 23:00:00,Mud Pump,0.7594172326873978,2024-08-13 02:00:00,Operator_5,Mud Pump issue resolved. Pressure relief valve was stuck. Cleaned and tested. System stable.,0.3585685828003181,21.0
+2024-06-24 02:00:00,Draw Works,0.6056796677968496,2024-06-25 00:00:00,Operator_3,Drilling Pump 1 pressure continues to rise. Temperature also elevated. Scheduled maintenance check.,0.3202563076101743,22.0
+2024-06-24 04:00:00,Draw Works,0.5761103689339764,2024-06-25 00:00:00,Operator_3,Drilling Pump 1 pressure continues to rise. Temperature also elevated. Scheduled maintenance check.,0.3202563076101743,20.0
+2024-06-25 08:00:00,Draw Works,0.6129839999128933,2024-06-25 00:00:00,Operator_3,Drilling Pump 1 pressure continues to rise. Temperature also elevated. Scheduled maintenance check.,0.3202563076101743,8.0
+2024-08-12 03:00:00,Draw Works,0.5808960043932677,2024-08-13 00:00:00,Operator_5,ALERT: Sudden pressure spike detected on Mud Pump! Vibration levels abnormally high. Investigating immediately.,0.3086066999241839,21.0
+2024-08-12 06:00:00,Draw Works,0.5879646870447252,2024-08-13 00:00:00,Operator_5,ALERT: Sudden pressure spike detected on Mud Pump! Vibration levels abnormally high. Investigating immediately.,0.3086066999241839,18.0
+2024-08-13 14:00:00,Draw Works,0.6049910681219419,2024-08-13 00:00:00,Operator_5,ALERT: Sudden pressure spike detected on Mud Pump! Vibration levels abnormally high. Investigating immediately.,0.3086066999241839,14.0
+2024-06-19 04:00:00,Mud Pump,0.6363766350393241,2024-06-20 00:00:00,Operator_3,Noticed gradual increase in pressure on Drilling Pump 1. Monitoring situation.,0.26967994498529685,20.0
+2024-06-19 10:00:00,Mud Pump,0.5789541287673655,2024-06-20 00:00:00,Operator_3,Noticed gradual increase in pressure on Drilling Pump 1. Monitoring situation.,0.26967994498529685,14.0
+2024-06-20 19:00:00,Mud Pump,0.5706615433341601,2024-06-20 00:00:00,Operator_3,Noticed gradual increase in pressure on Drilling Pump 1. Monitoring situation.,0.26967994498529685,19.0
+2024-08-12 15:00:00,Drilling Pump 2,0.5690641583772258,2024-08-13 02:00:00,Operator_5,Mud Pump issue resolved. Pressure relief valve was stuck. Cleaned and tested. System stable.,0.23904572186687872,11.0
+2024-08-12 17:00:00,Rotary Table,0.5816553003943125,2024-08-13 00:00:00,Operator_5,ALERT: Sudden pressure spike detected on Mud Pump! Vibration levels abnormally high. Investigating immediately.,0.23904572186687872,7.0
+2024-09-10 01:00:00,Draw Works,0.5820266435530279,2024-09-11 00:00:00,Operator_2,Rotary Table temperature dropped unexpectedly. Checking cooling system.,0.20412414523193154,23.0
+2024-06-19 20:00:00,Draw Works,0.672080594126591,2024-06-20 00:00:00,Operator_3,Noticed gradual increase in pressure on Drilling Pump 1. Monitoring situation.,0.17407765595569785,4.0
+2024-09-10 00:00:00,Drilling Pump 2,0.5816782322969332,2024-09-11 00:00:00,Operator_2,Rotary Table temperature dropped unexpectedly. Checking cooling system.,0.15811388300841897,24.0
+2024-09-10 03:00:00,Drilling Pump 2,0.5755243685018995,2024-09-11 00:00:00,Operator_2,Rotary Table temperature dropped unexpectedly. Checking cooling system.,0.15811388300841897,21.0
+2024-09-10 06:00:00,Mud Pump,0.5781107903333228,2024-09-11 00:00:00,Operator_2,Rotary Table temperature dropped unexpectedly. Checking cooling system.,0.15811388300841897,18.0
+2024-09-10 08:00:00,Mud Pump,0.5643876707020694,2024-09-11 00:00:00,Operator_2,Rotary Table temperature dropped unexpectedly. Checking cooling system.,0.15811388300841897,16.0
+2024-09-11 05:00:00,Mud Pump,0.6427798454811954,2024-09-11 00:00:00,Operator_2,Rotary Table temperature dropped unexpectedly. Checking cooling system.,0.15811388300841897,5.0
+2024-09-11 21:00:00,Mud Pump,0.5744783232538536,2024-09-11 00:00:00,Operator_2,Rotary Table temperature dropped unexpectedly. Checking cooling system.,0.15811388300841897,21.0
+2024-08-12 03:00:00,Draw Works,0.5808960043932677,2024-08-13 02:00:00,Operator_5,Mud Pump issue resolved. Pressure relief valve was stuck. Cleaned and tested. System stable.,0.15430334996209194,23.0
+2024-08-12 06:00:00,Draw Works,0.5879646870447252,2024-08-13 02:00:00,Operator_5,Mud Pump issue resolved. Pressure relief valve was stuck. Cleaned and tested. System stable.,0.15430334996209194,20.0
+2024-08-13 14:00:00,Draw Works,0.6049910681219419,2024-08-13 02:00:00,Operator_5,Mud Pump issue resolved. Pressure relief valve was stuck. Cleaned and tested. System stable.,0.15430334996209194,12.0
+2024-08-14 02:00:00,Draw Works,0.6219556537803443,2024-08-13 02:00:00,Operator_5,Mud Pump issue resolved. Pressure relief valve was stuck. Cleaned and tested. System stable.,0.15430334996209194,24.0
+2024-09-12 01:00:00,Drilling Pump 2,0.6012386605467708,2024-09-12 00:00:00,Operator_2,Found issue with Rotary Table temperature sensor. Replacement ordered.,0.14907119849998599,1.0
+2024-09-12 13:00:00,Drilling Pump 2,0.589105931912227,2024-09-12 00:00:00,Operator_2,Found issue with Rotary Table temperature sensor. Replacement ordered.,0.14907119849998599,13.0
+2024-09-12 23:00:00,Drilling Pump 2,0.641608586562518,2024-09-12 00:00:00,Operator_2,Found issue with Rotary Table temperature sensor. Replacement ordered.,0.14907119849998599,23.0
+2024-09-11 05:00:00,Mud Pump,0.6427798454811954,2024-09-12 00:00:00,Operator_2,Found issue with Rotary Table temperature sensor. Replacement ordered.,0.14907119849998599,19.0
+2024-09-11 21:00:00,Mud Pump,0.5744783232538536,2024-09-12 00:00:00,Operator_2,Found issue with Rotary Table temperature sensor. Replacement ordered.,0.14907119849998599,3.0
+2024-09-12 05:00:00,Mud Pump,0.6103310318217782,2024-09-12 00:00:00,Operator_2,Found issue with Rotary Table temperature sensor. Replacement ordered.,0.14907119849998599,5.0
+2024-09-12 21:00:00,Mud Pump,0.5805743964156047,2024-09-12 00:00:00,Operator_2,Found issue with Rotary Table temperature sensor. Replacement ordered.,0.14907119849998599,21.0
+2024-08-12 17:00:00,Rotary Table,0.5816553003943125,2024-08-13 02:00:00,Operator_5,Mud Pump issue resolved. Pressure relief valve was stuck. Cleaned and tested. System stable.,0.11952286093343936,9.0
